@@ -1,3 +1,7 @@
+<a href="https://github.com/Janshafin"><img src="assets/klein-plate.webp" width="100%" alt="Lot 02, flasharb. A plaster balance beam carries a gold stack and a plaster stack; a gold block crosses and returns, the beam comes back to level, and a small gold block, the spread, drops out."></a>
+
+<sub>Lot 02 in <a href="https://github.com/Janshafin">Jan Shafin’s works</a> · Tested on a local chain · Flow A in both directions · Huff executor in progress</sub>
+
 # flasharb
 
 Atomic flash arbitrage between Uniswap v4 and 1inch Aqua, built at ETHGlobal Mumbai 2026.
